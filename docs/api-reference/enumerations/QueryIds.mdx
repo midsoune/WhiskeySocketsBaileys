@@ -1,9 +1,11 @@
 ---
 title: "QueryIds"
-description: "Enumeration QueryIds in the Baileys API."
+description: "The IDs of WhatsApp's GraphQL queries."
 ---
 
-Defined in: [baileys/src/Types/Mex.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L23)
+Defined in: [baileys/src/Types/Mex.ts:44](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L44)
+
+The IDs of WhatsApp's GraphQL queries. WhatsApp can change them in new versions of WhatsApp Web.
 
 ## Enumeration Members
 
@@ -11,7 +13,9 @@ Defined in: [baileys/src/Types/Mex.ts:23](https://github.com/WhiskeySockets/Bail
 
 > **ADMIN\_COUNT**: `"7130823597031706"`
 
-Defined in: [baileys/src/Types/Mex.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L32)
+Defined in: [baileys/src/Types/Mex.ts:62](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L62)
+
+Count a channel's admins.
 
 ***
 
@@ -19,9 +23,9 @@ Defined in: [baileys/src/Types/Mex.ts:32](https://github.com/WhiskeySockets/Bail
 
 > **CATALOG**: `"29516483177936279"`
 
-Defined in: [baileys/src/Types/Mex.ts:49](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L49)
+Defined in: [baileys/src/Types/Mex.ts:84](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L84)
 
-WAWebQueryCatalogQuery
+WAWebQueryCatalogQuery.
 
 ***
 
@@ -29,9 +33,9 @@ WAWebQueryCatalogQuery
 
 > **CATALOG\_ADD\_PRODUCT**: `"24249359867999500"`
 
-Defined in: [baileys/src/Types/Mex.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L53)
+Defined in: [baileys/src/Types/Mex.ts:92](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L92)
 
-WAWebBizCatalogManagementAddProductMutation, sent to Facebook's GraphQL API
+WAWebBizCatalogManagementAddProductMutation, sent to Facebook's GraphQL API.
 
 ***
 
@@ -39,9 +43,19 @@ WAWebBizCatalogManagementAddProductMutation, sent to Facebook's GraphQL API
 
 > **CATALOG\_COLLECTIONS**: `"29398139243143451"`
 
-Defined in: [baileys/src/Types/Mex.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L51)
+Defined in: [baileys/src/Types/Mex.ts:86](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L86)
 
-WAWebQueryProductCollectionsQuery
+WAWebQueryProductCollectionsQuery.
+
+***
+
+### CATALOG\_COLLECTIONS\_FETCH\_OWN
+
+> **CATALOG\_COLLECTIONS\_FETCH\_OWN**: `"9687699931342731"`
+
+Defined in: [baileys/src/Types/Mex.ts:90](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L90)
+
+WAWebBizCatalogManagementFetchCollectionsQuery, sent to Facebook's GraphQL API.
 
 ***
 
@@ -49,9 +63,9 @@ WAWebQueryProductCollectionsQuery
 
 > **CATALOG\_DELETE\_PRODUCT**: `"9376108569185474"`
 
-Defined in: [baileys/src/Types/Mex.ts:57](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L57)
+Defined in: [baileys/src/Types/Mex.ts:96](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L96)
 
-WAWebBizCatalogManagementDeleteProductMutation, sent to Facebook's GraphQL API
+WAWebBizCatalogManagementDeleteProductMutation, sent to Facebook's GraphQL API.
 
 ***
 
@@ -59,9 +73,19 @@ WAWebBizCatalogManagementDeleteProductMutation, sent to Facebook's GraphQL API
 
 > **CATALOG\_EDIT\_PRODUCT**: `"9889773371084956"`
 
-Defined in: [baileys/src/Types/Mex.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L55)
+Defined in: [baileys/src/Types/Mex.ts:94](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L94)
 
-WAWebBizCatalogManagementEditProductMutation, sent to Facebook's GraphQL API
+WAWebBizCatalogManagementEditProductMutation, sent to Facebook's GraphQL API.
+
+***
+
+### CATALOG\_FETCH\_OWN
+
+> **CATALOG\_FETCH\_OWN**: `"9957894520961099"`
+
+Defined in: [baileys/src/Types/Mex.ts:88](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L88)
+
+WAWebBizCatalogManagementFetchCatalogQuery, sent to Facebook's GraphQL API.
 
 ***
 
@@ -69,7 +93,9 @@ WAWebBizCatalogManagementEditProductMutation, sent to Facebook's GraphQL API
 
 > **CHANGE\_OWNER**: `"7341777602580933"`
 
-Defined in: [baileys/src/Types/Mex.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L33)
+Defined in: [baileys/src/Types/Mex.ts:64](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L64)
+
+Give a channel to another owner.
 
 ***
 
@@ -77,7 +103,9 @@ Defined in: [baileys/src/Types/Mex.ts:33](https://github.com/WhiskeySockets/Bail
 
 > **CREATE**: `"8823471724422422"`
 
-Defined in: [baileys/src/Types/Mex.ts:24](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L24)
+Defined in: [baileys/src/Types/Mex.ts:46](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L46)
+
+Create a channel.
 
 ***
 
@@ -85,7 +113,9 @@ Defined in: [baileys/src/Types/Mex.ts:24](https://github.com/WhiskeySockets/Bail
 
 > **DELETE**: `"30062808666639665"`
 
-Defined in: [baileys/src/Types/Mex.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L35)
+Defined in: [baileys/src/Types/Mex.ts:68](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L68)
+
+Delete a channel.
 
 ***
 
@@ -93,7 +123,9 @@ Defined in: [baileys/src/Types/Mex.ts:35](https://github.com/WhiskeySockets/Bail
 
 > **DEMOTE**: `"6551828931592903"`
 
-Defined in: [baileys/src/Types/Mex.ts:34](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L34)
+Defined in: [baileys/src/Types/Mex.ts:66](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L66)
+
+Remove an admin from a channel.
 
 ***
 
@@ -101,7 +133,9 @@ Defined in: [baileys/src/Types/Mex.ts:34](https://github.com/WhiskeySockets/Bail
 
 > **FOLLOW**: `"24404358912487870"`
 
-Defined in: [baileys/src/Types/Mex.ts:28](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L28)
+Defined in: [baileys/src/Types/Mex.ts:54](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L54)
+
+Follow a channel.
 
 ***
 
@@ -109,9 +143,9 @@ Defined in: [baileys/src/Types/Mex.ts:28](https://github.com/WhiskeySockets/Bail
 
 > **GROUP\_UPDATE\_PROPERTY**: `"9418211574894172"`
 
-Defined in: [baileys/src/Types/Mex.ts:39](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L39)
+Defined in: [baileys/src/Types/Mex.ts:74](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L74)
 
-WAWebMexUpdateGroupPropertyJobMutation
+WAWebMexUpdateGroupPropertyJobMutation.
 
 ***
 
@@ -119,7 +153,9 @@ WAWebMexUpdateGroupPropertyJobMutation
 
 > **MESSAGE\_CAPPING\_INFO**: `"24503548349331633"`
 
-Defined in: [baileys/src/Types/Mex.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L37)
+Defined in: [baileys/src/Types/Mex.ts:72](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L72)
+
+Read the limit of messages to new chats.
 
 ***
 
@@ -127,7 +163,9 @@ Defined in: [baileys/src/Types/Mex.ts:37](https://github.com/WhiskeySockets/Bail
 
 > **METADATA**: `"6563316087068696"`
 
-Defined in: [baileys/src/Types/Mex.ts:26](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L26)
+Defined in: [baileys/src/Types/Mex.ts:50](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L50)
+
+Read a channel.
 
 ***
 
@@ -135,7 +173,19 @@ Defined in: [baileys/src/Types/Mex.ts:26](https://github.com/WhiskeySockets/Bail
 
 > **MUTE**: `"29766401636284406"`
 
-Defined in: [baileys/src/Types/Mex.ts:30](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L30)
+Defined in: [baileys/src/Types/Mex.ts:58](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L58)
+
+Mute a channel.
+
+***
+
+### ORDER\_GET
+
+> **ORDER\_GET**: `"40795156080097952"`
+
+Defined in: [baileys/src/Types/Mex.ts:98](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L98)
+
+WAWebBizQueryOrderJobQuery, sent to WhatsApp's catalog GraphQL API.
 
 ***
 
@@ -143,7 +193,9 @@ Defined in: [baileys/src/Types/Mex.ts:30](https://github.com/WhiskeySockets/Bail
 
 > **REACHOUT\_TIMELOCK**: `"23983697327930364"`
 
-Defined in: [baileys/src/Types/Mex.ts:36](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L36)
+Defined in: [baileys/src/Types/Mex.ts:70](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L70)
+
+Read whether the account may message new people.
 
 ***
 
@@ -151,7 +203,9 @@ Defined in: [baileys/src/Types/Mex.ts:36](https://github.com/WhiskeySockets/Bail
 
 > **SUBSCRIBERS**: `"9783111038412085"`
 
-Defined in: [baileys/src/Types/Mex.ts:27](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L27)
+Defined in: [baileys/src/Types/Mex.ts:52](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L52)
+
+Read a channel's followers.
 
 ***
 
@@ -159,7 +213,9 @@ Defined in: [baileys/src/Types/Mex.ts:27](https://github.com/WhiskeySockets/Bail
 
 > **UNFOLLOW**: `"9767147403369991"`
 
-Defined in: [baileys/src/Types/Mex.ts:29](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L29)
+Defined in: [baileys/src/Types/Mex.ts:56](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L56)
+
+Stop following a channel.
 
 ***
 
@@ -167,7 +223,9 @@ Defined in: [baileys/src/Types/Mex.ts:29](https://github.com/WhiskeySockets/Bail
 
 > **UNMUTE**: `"9864994326891137"`
 
-Defined in: [baileys/src/Types/Mex.ts:31](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L31)
+Defined in: [baileys/src/Types/Mex.ts:60](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L60)
+
+Unmute a channel.
 
 ***
 
@@ -175,7 +233,9 @@ Defined in: [baileys/src/Types/Mex.ts:31](https://github.com/WhiskeySockets/Bail
 
 > **UPDATE\_METADATA**: `"24250201037901610"`
 
-Defined in: [baileys/src/Types/Mex.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L25)
+Defined in: [baileys/src/Types/Mex.ts:48](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L48)
+
+Change a channel's name, description or picture.
 
 ***
 
@@ -183,9 +243,9 @@ Defined in: [baileys/src/Types/Mex.ts:25](https://github.com/WhiskeySockets/Bail
 
 > **USERNAME\_CHECK**: `"26122779627399568"`
 
-Defined in: [baileys/src/Types/Mex.ts:45](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L45)
+Defined in: [baileys/src/Types/Mex.ts:80](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L80)
 
-WAWebMexUsernameAvailabilityQuery
+WAWebMexUsernameAvailabilityQuery.
 
 ***
 
@@ -193,9 +253,9 @@ WAWebMexUsernameAvailabilityQuery
 
 > **USERNAME\_GET**: `"25347099718279209"`
 
-Defined in: [baileys/src/Types/Mex.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L41)
+Defined in: [baileys/src/Types/Mex.ts:76](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L76)
 
-WAWebMexGetUsernameJobQuery
+WAWebMexGetUsernameJobQuery.
 
 ***
 
@@ -203,9 +263,9 @@ WAWebMexGetUsernameJobQuery
 
 > **USERNAME\_KEY\_SET**: `"9749436995157074"`
 
-Defined in: [baileys/src/Types/Mex.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L47)
+Defined in: [baileys/src/Types/Mex.ts:82](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L82)
 
-WAWebMexSetUsernameKeyJobMutation
+WAWebMexSetUsernameKeyJobMutation.
 
 ***
 
@@ -213,6 +273,6 @@ WAWebMexSetUsernameKeyJobMutation
 
 > **USERNAME\_SET**: `"25757341163897635"`
 
-Defined in: [baileys/src/Types/Mex.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L43)
+Defined in: [baileys/src/Types/Mex.ts:78](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Mex.ts#L78)
 
-WAWebMexSetUsernameJobMutation
+WAWebMexSetUsernameJobMutation.

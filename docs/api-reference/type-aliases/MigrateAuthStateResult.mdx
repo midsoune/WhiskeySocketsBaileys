@@ -5,7 +5,7 @@ description: "Result of a migrateAuthState run."
 
 > **MigrateAuthStateResult**: `object`
 
-Defined in: [baileys/src/Utils/migrate-auth-state.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/migrate-auth-state.ts#L11)
+Defined in: [baileys/src/Utils/migrate-auth-state.ts:11](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/migrate-auth-state.ts#L11)
 
 Result of a [migrateAuthState](/api-reference/functions/migrateAuthState) run.
 
@@ -19,18 +19,28 @@ and destination.
 
 > **counts**: `Partial`\<`Record`\<keyof [`SignalDataTypeMap`](/api-reference/type-aliases/SignalDataTypeMap), `number`\>\>
 
+How many records of each type were copied.
+
 ### creds
 
 > **creds**: `object`
+
+Whether the credentials were copied.
 
 #### creds.copied
 
 > **copied**: `boolean`
 
+Whether they were copied.
+
 ### verified
 
 > **verified**: `boolean`
 
+Whether both stores have records with the same IDs. Their values aren't compared.
+
 ### warnings
 
 > **warnings**: `string`[]
+
+What went wrong, if anything.

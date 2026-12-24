@@ -1,0 +1,28 @@
+---
+title: "updateMessageWithPollAddOption"
+description: "Adds an option to a stored poll, unless it is already there."
+---
+
+> **updateMessageWithPollAddOption**(`msg`, `update`): `void`
+
+Defined in: [baileys/src/Utils/messages.ts:1462](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/messages.ts#L1462)
+
+Adds an option to a stored poll, unless it is already there. Changes the message itself.
+
+## Parameters
+
+### msg
+
+`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"message"`\>
+
+the poll message
+
+### update
+
+[`PollAddOptionMessage`](/api-reference/type-aliases/PollAddOptionMessage)
+
+the new option
+
+## Returns
+
+`void`

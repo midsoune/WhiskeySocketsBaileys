@@ -1,9 +1,11 @@
 ---
 title: "RetryReason"
-description: "Enumeration RetryReason in the Baileys API."
+description: "Why a device asks for a message again."
 ---
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L50)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:67](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L67)
+
+Why a device asks for a message again. The codes are WhatsApp Web's.
 
 ## Enumeration Members
 
@@ -11,7 +13,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:50](https://github.com/W
 
 > **AdvFailure**: `12`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:65](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L65)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:93](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L93)
+
+The linked device's identity couldn't be checked.
 
 ***
 
@@ -19,7 +23,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:65](https://github.com/W
 
 > **BadBroadcastEphemeralSetting**: `10`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:63](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L63)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:89](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L89)
+
+The disappearing timer of a broadcast is wrong.
 
 ***
 
@@ -27,9 +33,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:63](https://github.com/W
 
 > **SignalErrorBadMac**: `7`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:60](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L60)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:83](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L83)
 
-Explicit MAC failure - session is definitely out of sync
+Explicit MAC failure - session is definitely out of sync.
 
 ***
 
@@ -37,7 +43,9 @@ Explicit MAC failure - session is definitely out of sync
 
 > **SignalErrorFutureMessage**: `6`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:58](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L58)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:81](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L81)
+
+The message is too far ahead of the session.
 
 ***
 
@@ -45,7 +53,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:58](https://github.com/W
 
 > **SignalErrorInvalidKey**: `2`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L53)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:73](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L73)
+
+A key is invalid.
 
 ***
 
@@ -53,7 +63,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:53](https://github.com/W
 
 > **SignalErrorInvalidKeyId**: `3`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L54)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:75](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L75)
+
+A pre-key wasn't found.
 
 ***
 
@@ -61,9 +73,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:54](https://github.com/W
 
 > **SignalErrorInvalidMessage**: `4`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L56)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:77](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L77)
 
-MAC verification failed - most common cause of decryption failures
+MAC verification failed - most common cause of decryption failures.
 
 ***
 
@@ -71,7 +83,9 @@ MAC verification failed - most common cause of decryption failures
 
 > **SignalErrorInvalidMsgKey**: `9`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:62](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L62)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:87](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L87)
+
+The message's key is invalid.
 
 ***
 
@@ -79,7 +93,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:62](https://github.com/W
 
 > **SignalErrorInvalidSession**: `8`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:61](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L61)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:85](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L85)
+
+The session is invalid.
 
 ***
 
@@ -87,7 +103,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:61](https://github.com/W
 
 > **SignalErrorInvalidSignature**: `5`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:57](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L57)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:79](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L79)
+
+A signature is wrong.
 
 ***
 
@@ -95,7 +113,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:57](https://github.com/W
 
 > **SignalErrorNoSession**: `1`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:52](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L52)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:71](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L71)
+
+There is no session with the sender.
 
 ***
 
@@ -103,7 +123,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:52](https://github.com/W
 
 > **StatusRevokeDelay**: `13`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:66](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L66)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:95](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L95)
+
+WhatsApp Web's code for a delayed status deletion.
 
 ***
 
@@ -111,7 +133,9 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:66](https://github.com/W
 
 > **UnknownCompanionNoPrekey**: `11`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:64](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L64)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:91](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L91)
+
+The message is from an unknown linked device and has no pre-key.
 
 ***
 
@@ -119,4 +143,6 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:64](https://github.com/W
 
 > **UnknownError**: `0`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L51)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:69](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L69)
+
+Anything else.

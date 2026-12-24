@@ -1,11 +1,13 @@
 ---
 title: "parseAndInjectE2ESessions"
-description: "Function parseAndInjectE2ESessions in the Baileys API."
+description: "Reads the keys WhatsApp sent for some devices, and starts a session with each."
 ---
 
 > **parseAndInjectE2ESessions**(`node`, `repository`): `Promise`\<`void`\>
 
-Defined in: [baileys/src/Utils/signal.ts:137](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L137)
+Defined in: [baileys/src/Utils/signal.ts:185](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/signal.ts#L185)
+
+Reads the keys WhatsApp sent for some devices, and starts a session with each.
 
 ## Parameters
 
@@ -13,10 +15,18 @@ Defined in: [baileys/src/Utils/signal.ts:137](https://github.com/WhiskeySockets/
 
 [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
 
+WhatsApp's answer
+
 ### repository
 
 [`SignalRepositoryWithLIDStore`](/api-reference/interfaces/SignalRepositoryWithLIDStore)
 
+the Signal repository, `sock.signalRepository`
+
 ## Returns
 
 `Promise`\<`void`\>
+
+## Throws
+
+the first error WhatsApp gave for a device, after the other devices are done

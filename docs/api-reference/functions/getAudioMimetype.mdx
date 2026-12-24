@@ -1,0 +1,24 @@
+---
+title: "getAudioMimetype"
+description: "Tells what kind of audio a file is, from its first bytes."
+---
+
+> **getAudioMimetype**(`filePath`): `Promise`\<`undefined` \| `string`\>
+
+Defined in: [baileys/src/Utils/messages-media.ts:357](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L357)
+
+Tells what kind of audio a file is, from its first bytes.
+
+## Parameters
+
+### filePath
+
+`string`
+
+the file
+
+## Returns
+
+`Promise`\<`undefined` \| `string`\>
+
+the MIME type, or `undefined` if WhatsApp doesn't take it as audio

@@ -1,15 +1,19 @@
 ---
 title: "makeNoiseHandler"
-description: "Function makeNoiseHandler in the Baileys API."
+description: "Makes the encryption of the connection to WhatsApp."
 ---
 
-> **makeNoiseHandler**(`__namedParameters`): `object`
+> **makeNoiseHandler**(`options`): `object`
 
-Defined in: [baileys/src/Utils/noise-handler.ts:113](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L113)
+Defined in: [baileys/src/Utils/noise-handler.ts:129](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L129)
+
+Makes the encryption of the connection to WhatsApp.
 
 ## Parameters
 
-### \_\_namedParameters
+### options
+
+your key, the header, and the logger
 
 #### certificateRoot?
 
@@ -36,6 +40,8 @@ overrides WhatsApp's root for the server certificate check; only for test server
 ## Returns
 
 `object`
+
+functions for the handshake, and to encrypt and decrypt frames
 
 ### authenticate()
 

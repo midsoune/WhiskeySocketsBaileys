@@ -1,11 +1,13 @@
 ---
 title: "GroupParticipant"
-description: "Type Alias GroupParticipant in the Baileys API."
+description: "A member of a group."
 ---
 
 > **GroupParticipant**: [`Contact`](/api-reference/interfaces/Contact) & `object`
 
-Defined in: [baileys/src/Types/GroupMetadata.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L4)
+Defined in: [baileys/src/Types/GroupMetadata.ts:5](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L5)
+
+A member of a group.
 
 ## Type declaration
 
@@ -13,10 +15,16 @@ Defined in: [baileys/src/Types/GroupMetadata.ts:4](https://github.com/WhiskeySoc
 
 > `optional` **admin**: `"admin"` \| `"superadmin"` \| `null`
 
+`'admin'` for an admin, `'superadmin'` for the creator, and `null` for everyone else.
+
 ### isAdmin?
 
 > `optional` **isAdmin**: `boolean`
 
+Whether the member is an admin. Not always filled: use `admin`.
+
 ### isSuperAdmin?
 
 > `optional` **isSuperAdmin**: `boolean`
+
+Whether the member created the group. Not always filled: use `admin`.
