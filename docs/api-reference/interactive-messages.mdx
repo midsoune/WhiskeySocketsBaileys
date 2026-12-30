@@ -39,7 +39,7 @@ type InteractiveMessageContent = {
   Extra fields for the message's `WAContextInfo`. They are merged with the ones Baileys sets.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L592)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Message.ts#L619)</div>
 
 ### ButtonsMessageContent
 
@@ -85,7 +85,7 @@ await sock.sendMessage(jid, {
 })
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L567)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Message.ts#L594)</div>
 
 ### ListMessageContent
 
@@ -116,7 +116,7 @@ type ListMessageContent = { list: ListOptions } & Mentionable & Contextable
   Extra fields for the message's `WAContextInfo`. They are merged with the ones Baileys sets.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L585)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Message.ts#L612)</div>
 
 ### TemplateMessageContent
 
@@ -149,7 +149,7 @@ type TemplateMessageContent = { template: TemplateOptions } & Mentionable & Cont
   Extra fields for the message's `WAContextInfo`. They are merged with the ones Baileys sets.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L578)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Message.ts#L605)</div>
 
 ### InteractiveResponse
 
@@ -236,7 +236,7 @@ type InteractiveResponse = InteractiveResponseBase &
   The version of the flow.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L451)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L451)</div>
 
 ### InteractiveHeader
 
@@ -279,7 +279,7 @@ Set at most one of `image`, `video`, `document` or `location`.
   WA Web ignores location headers; the phone apps show them.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L9)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L9)</div>
 
 ### NativeFlowListRow
 
@@ -301,7 +301,7 @@ One row of a `single_select` native flow button.
   A heading above the title.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L31)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L31)</div>
 
 ### NativeFlowListSection
 
@@ -319,7 +319,7 @@ A group of rows in a `single_select` button.
   The rows.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L43)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L43)</div>
 
 ### NativeFlowButton
 
@@ -397,7 +397,7 @@ type NativeFlowButton =
   The flow's parameters.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L61)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L61)</div>
 
 ### LimitedTimeOfferOptions
 
@@ -421,7 +421,7 @@ when set, or opens `url` otherwise.
   Optional expiration timestamp in Unix milliseconds (or a `Date`).
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L123)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L123)</div>
 
 ### NativeFlowOptions
 
@@ -482,7 +482,7 @@ The buttons of an interactive message.
   uses the default, because the message does not hold this choice.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L135)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L135)</div>
 
 ### InteractiveCarouselCard
 
@@ -504,7 +504,7 @@ A card of a carousel. The header must carry an image or a video.
   The card's buttons.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L186)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L186)</div>
 
 ### InteractiveCarouselOptions
 
@@ -522,7 +522,7 @@ Cards people can swipe through.
   WhatsApp renders only version 1. Defaults to 1.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L198)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L198)</div>
 
 ### FormChoice
 
@@ -536,7 +536,7 @@ One answer people can pick in a form.
   The text of the answer.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L208)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L208)</div>
 
 ### FormChoiceStep
 
@@ -574,7 +574,7 @@ A question with answers to pick from.
   The text of the button that leaves this step.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L216)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L216)</div>
 
 ### FormFollowUp
 
@@ -590,7 +590,7 @@ type FormFollowUp = Omit<FormChoiceStep, 'type' | 'label' | 'button'> & {
   The question.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L236)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L236)</div>
 
 ### FormPill
 
@@ -604,7 +604,7 @@ type FormPill = FormChoice & { followUps?: FormFollowUp[] }
   Up to 3 questions that show up below once someone picks this pill. Not possible with `multiple`.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L242)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L242)</div>
 
 ### FormPillStep
 
@@ -625,7 +625,7 @@ type FormPillStep = Omit<FormChoiceStep, 'type' | 'options'> & {
   A question with its answers in a row of pills.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L248)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L248)</div>
 
 ### FormTextField
 
@@ -647,7 +647,7 @@ A text field of a form.
   The text it holds at the start, up to 128 characters.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L256)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L256)</div>
 
 ### FormTextStep
 
@@ -669,7 +669,7 @@ A step with text fields to fill in.
   The text of the button that leaves this step.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L268)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L268)</div>
 
 ### FormOptions
 
@@ -683,7 +683,7 @@ A form that opens in the chat. The whole form is in the message, so it needs no 
   The steps, 1 to 3. People see one at a time.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L280)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L280)</div>
 
 ### FormAnswers
 
@@ -695,7 +695,7 @@ an answer of their own. `[answers.topics ?? []].flat()` reads both.
 type FormAnswers = Record<string, string | string[]>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L292)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L292)</div>
 
 ### InteractiveMessageOptions
 
@@ -740,7 +740,7 @@ await sock.sendMessage(jid, {
 })
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L313)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L313)</div>
 
 ### ButtonsHeader
 
@@ -751,7 +751,7 @@ Header of `replyButtons` or a `templateMessage`: a title or one media item.
 type ButtonsHeader = Omit<InteractiveHeader, 'subtitle' | 'jpegThumbnail'>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L332)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L332)</div>
 
 ### ReplyButtonsOptions
 
@@ -773,7 +773,7 @@ A message with reply buttons.
   The buttons.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L335)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L335)</div>
 
 ### TemplateOptions
 
@@ -799,7 +799,7 @@ A message built like a WhatsApp Business template.
   The template's ID.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L347)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L347)</div>
 
 ### ListOptions
 
@@ -825,7 +825,7 @@ A message with a button that opens a list.
   Small text under the main text.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L361)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L361)</div>
 
 ### ReplyButton
 
@@ -843,7 +843,7 @@ type ReplyButton = { id: string; text: string } | proto.Message.ButtonsMessage.I
   The text on the button.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L375)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L375)</div>
 
 ### TemplateButton
 
@@ -873,7 +873,7 @@ type TemplateButton =
   The number to call.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L385)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L385)</div>
 
 ### ListRow
 
@@ -897,7 +897,7 @@ type ListRow =
   The text of the row.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L410)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L410)</div>
 
 ### ListSection
 
@@ -911,7 +911,7 @@ A group of rows in a list.
   The rows.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L422)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L422)</div>
 
 ### NativeFlowResponseOptions
 
@@ -937,7 +937,7 @@ Payload of an `interactiveResponseMessage` you send in reply to a native flow.
   Text shown in the reply bubble.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Interactive.ts#L430)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Interactive.ts#L430)</div>
 
 ## Functions
 
@@ -961,4 +961,4 @@ function getInteractiveResponse(
 const response = getInteractiveResponse(msg)
 ```
 
-<div className="ref-links">[Read the answers](/messaging/forms#read-the-answers) [Read the reply](/messaging/interactive-messages#read-the-reply) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/interactive-messages.ts#L1182)</div>
+<div className="ref-links">[Read the answers](/messaging/forms#read-the-answers) [Read the reply](/messaging/interactive-messages#read-the-reply) [Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/interactive-messages.ts#L1182)</div>

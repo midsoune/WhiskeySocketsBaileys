@@ -344,7 +344,7 @@ Every option of `makeWASocket()`. All of them have a default except `auth`.
   ```
 </ResponseField>
 
-<div className="ref-links">[Socket options](/concepts/socket-config) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L97)</div>
+<div className="ref-links">[Socket options](/concepts/socket-config) [Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L97)</div>
 
 ### ReconnectPolicy
 
@@ -354,7 +354,7 @@ Returns the delay in ms before reconnecting, or `false` to stay disconnected.
 type ReconnectPolicy = (context: ReconnectContext) => number | false
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L450)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L450)</div>
 
 ### ReconnectContext
 
@@ -384,7 +384,7 @@ What a [`ReconnectPolicy`](/api-reference/socket-options#reconnectpolicy) knows 
   How long the connection was open in ms. Not set if it closed before it opened.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L434)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L434)</div>
 
 ### BrowsersMap
 
@@ -415,7 +415,7 @@ devices. Each takes the browser's name, such as `'Chrome'`.
   Shows up as the operating system this process runs on.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L41)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/index.ts#L41)</div>
 
 ### WABrowserDescription
 
@@ -426,7 +426,7 @@ has ready-made values.
 type WABrowserDescription = [string, string, string]
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L17)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L17)</div>
 
 ### WAVersion
 
@@ -436,7 +436,7 @@ A version of WhatsApp Web, for example `[2, 3000, 1023223821]`.
 type WAVersion = [number, number, number]
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L12)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L12)</div>
 
 ### CacheStore
 
@@ -462,7 +462,7 @@ A cache Baileys can use. `NodeCache` from `@cacheable/node-cache` fits, and so d
   Stops the cache's timers and connections.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L20)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L20)</div>
 
 ### PossiblyExtendedCacheStore
 
@@ -496,7 +496,7 @@ type PossiblyExtendedCacheStore = CacheStore & {
   ```
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L34)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L34)</div>
 
 ### RecentMessageCacheOptions
 
@@ -520,7 +520,7 @@ See `SocketConfig.recentMessageCache`.
   ones push them out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L64)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L64)</div>
 
 ### TransactionCapabilityOptions
 
@@ -534,7 +534,7 @@ How often a transaction is saved again when the store fails.
   How long to wait between tries, in milliseconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L379)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Auth.ts#L389)</div>
 
 ### HttpRequestOptions
 
@@ -552,7 +552,7 @@ type HttpRequestOptions = RequestInit & { agent?: Agent; dispatcher?: any }
   Undici dispatcher, for example a ProxyAgent. Bun's built-in undici cannot use one; pass `agent` there.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L85)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L85)</div>
 
 ### PatchedMessageWithRecipientJID
 
@@ -567,7 +567,7 @@ type PatchedMessageWithRecipientJID = proto.IMessage & { recipientJid?: string }
   to every device.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L44)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L44)</div>
 
 ### NoiseCertificateRoot
 
@@ -581,7 +581,7 @@ A key that certificates of WhatsApp's servers must be signed with.
   Serial of the root, which the intermediate names as its issuer. Defaults to 0.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L53)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Types/Socket.ts#L53)</div>
 
 ## Functions
 
@@ -609,7 +609,7 @@ function defaultReconnectPolicy(context: ReconnectContext): number | false
 return defaultReconnectPolicy(ctx)
 ```
 
-<div className="ref-links">[Reconnect policy](/concepts/connection#reconnect-policy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/reconnect.ts#L32)</div>
+<div className="ref-links">[Reconnect policy](/concepts/connection#reconnect-policy) [Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/reconnect.ts#L32)</div>
 
 ### fetchLatestWaWebVersion()
 
@@ -630,7 +630,7 @@ function fetchLatestWaWebVersion(
 
 **Returns** the version. If the request fails, the one of this release with `isLatest: false` and the `error`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L495)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/generics.ts#L495)</div>
 
 ### fetchLatestBaileysVersion()
 
@@ -652,7 +652,7 @@ function fetchLatestBaileysVersion(
 
 **Returns** the version. If the request fails, the one of this release with `isLatest: false` and the `error`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L450)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/generics.ts#L450)</div>
 
 ## Constants
 
@@ -672,4 +672,4 @@ const Browsers = {
 }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/browser-utils.ts#L20)</div>
+<div className="ref-links">[Source](https://github.com/midsoune/WhiskeySocketsBaileys/blob/master/packages/baileys/src/Utils/browser-utils.ts#L20)</div>
